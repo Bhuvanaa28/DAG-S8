@@ -1,6 +1,6 @@
 ## WATCH THE DEMO HERE
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/O4KMTpuMK50/0.jpg)](https://youtu.be/O4KMTpuMK50)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/4mh9kwlVvVo/0.jpg)](https://youtu.be/4mh9kwlVvVo)
 
 ### Query Outputs are stored as log files in LOGS/ folder from q1 to q9.
 
@@ -32,5 +32,5 @@ Retrive the current price of NVDIA and return the output in VALID JSON format
 Query N. Coder skill
 Generate a python function that takes input of 1, 5 and 10 year return of n stocks. Compare the returns and display which of them has given the best return in the last 1, 5 and 10 years. It should also return a pandas dataframe with the following columns: stock, 1 year return, 5 year return, 10 year return.
 
-Query L: Explainer skill
+Query O: Explainer skill
 python flow.py --explain s8-21e6e25a
