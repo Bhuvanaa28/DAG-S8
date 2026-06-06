@@ -1,0 +1,32 @@
+Coder skill
+══════════════════════════════════════════════════════════════════════════════
+session s8-32630d77  ─  query: Generate a python function that takes input of 1, 5 and 10 year return of n stocks. Compare the returns and display which of them has given the best return in the last 1, 5 and 10 years. It should also return a pandas dataframe with the following columns: stock, 1 year return, 5 year return, 10 year return.
+══════════════════════════════════════════════════════════════════════════════
+[memory.read] 6 hit(s) visible to every skill this run
+[n:1] planner            complete (10.3s)
+[n:2] coder              complete (6.8s)
+[n:3] explainer          complete (7.8s)
+[n:5] sandbox_executor   complete (7.8s)
+[n:4] formatter          complete (8.6s)
+
+══════════════════════════════════════════════════════════════════════════════
+FINAL: import pandas as pd
+
+def analyze_stock_returns(stock_data):
+    """
+    stock_data: List of dictionaries with keys 'stock', '1y', '5y', '10y'
+    """
+    df = pd.DataFrame(stock_data)
+    df.columns = ['stock', '1 year return', '5 year return', '10 year return']
+    
+    for col in ['1 year return', '5 year return', '10 year return']:
+        best_stock = df.loc[df[col].idxmax()]['stock']
+        print(f"Best performer in {col}: {best_stock}")
+    
+    return df
+
+# Example usage:
+data = [
+    {'stock': 'AAPL', '1y': 0.15, '5y': 0.20, '10y': 0.25},
+    {'stock': 'MSFT', '1y': 0.20, '5y': 0.25,
+══════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,20 @@
+
+══════════════════════════════════════════════════════════════════════════════
+session s8-7f3fbd72  ─  query: Find the currency conversion rate of USD to INR, EUR to INR, THB to INR.
+══════════════════════════════════════════════════════════════════════════════
+[memory.read] 8 hit(s) visible to every skill this run
+[n:1] planner            complete (6.9s)
+[n:2] researcher         complete (73.0s)
+[n:3] researcher         complete (49.0s)
+[n:4] researcher         complete (67.3s)
+[n:5] formatter          complete (8.3s)
+
+══════════════════════════════════════════════════════════════════════════════
+FINAL: Currency exchange rates fluctuate constantly due to market conditions. Based on the most recent data, here are the approximate conversion rates to the Indian Rupee (INR):
+
+1. USD to INR: Rates fluctuate frequently; please check a live financial source like XE, Wise, or Paytm at the time of your transaction for the most accurate mid-market rate.
+2. EUR to INR: Approximately 105.00 INR per 1 EUR.
+3. THB to INR: Approximately 2.88 INR per 1 THB.
+
+Because these rates change throughout the trading day, it is recommended to consult a real-time currency converter or your financial institution when pe
+══════════════════════════════════════════════════════════════════════════════

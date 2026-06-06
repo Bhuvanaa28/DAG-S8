@@ -1,0 +1,21 @@
+Query that requires a Critic verdict
+
+══════════════════════════════════════════════════════════════════════════════
+session s8-99072757  ─  query: Retrive the current price of NVDIA and return the output in VALID JSON format
+══════════════════════════════════════════════════════════════════════════════
+[memory.read] 4 hit(s) visible to every skill this run
+[n:1] planner            complete (6.9s)
+[n:2] researcher         complete (43.6s)
+[n:3] critic             complete (6.7s)
+  ↪ critic-fail recovery: planner node n:6 for n:2
+[n:5] formatter          complete (6.9s)
+[n:6] planner            complete (11.5s)
+[n:7] researcher         complete (26.9s)
+[n:8] formatter          complete (6.0s)
+[n:9] critic             complete (7.6s)
+[n:11] formatter          complete (11.9s)
+[n:10] explainer          complete (9.7s)
+
+══════════════════════════════════════════════════════════════════════════════
+FINAL: {"ticker": "NVDA", "company": "NVIDIA Corp", "current_price": 131.75, "currency": "USD"}
+══════════════════════════════════════════════════════════════════════════════
